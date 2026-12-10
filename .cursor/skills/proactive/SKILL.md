@@ -13,17 +13,17 @@ O objetivo é a Nexora conseguir criar anúncio neste portfólio, sem bloqueio. 
 
 1. Diga o que a Nexora ainda não consegue fazer: ver o portfólio, a Página, o Instagram, o WhatsApp, a NEXORA - CA ou o pixel, ou entrar com Acesso total.
 2. Se o clique que falta está nesta sessão, faça. Não peça licença para usar o browser que já está logado.
-3. Botão que não aparece não é o fim. Abra o link direto em `company/rinova/META.md` e leia a frase da tela.
+3. Botão que não aparece não é o fim. Abra o link direto em `company/<slug>/META.md` e leia a frase da tela.
 4. Troque de aba só entre o Chrome e a aba do Cursor que já estão neste Facebook. Não abra login.
 
 ## O que é bloqueio de verdade
 
 Pare só nestes casos. O código, a senha e o cartão ficam com a pessoa na frente da tela. Não peça o número.
 
-- O Facebook logado não é o do Osvaldir.
+- O Facebook logado não é o `facebook_de` da ficha.
 - A Meta pede senha, código ou cartão.
-- A CA01 teria de ser aberta, desativada ou apagada.
-- O botão é Excluir empresa ou Desativar na NEXORA - CA.
+- A conta quieta da ficha teria de ser aberta, desativada ou apagada.
+- O botão é Excluir empresa ou Desativar na conta da Nexora.
 - Publicar ou gastar.
 
 Qualquer outra frase da Meta é um passo. Leia, escolha o caminho que dá Acesso total à Nexora e continue.

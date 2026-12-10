@@ -7,7 +7,7 @@ description: >-
 
 # Meta — acesso da Nexora
 
-Lei: `company/rinova/META.md`. Mapa: `.cursor/skills/meta-platform/SKILL.md`. Trava: `.cursor/skills/proactive/SKILL.md`. Não feche o turno num passo que esta sessão ainda pode clicar.
+Agência: `company/NEXORA.md`. Lei desta clínica: `company/rinova/META.md`. Mapa: `.cursor/skills/meta-platform/SKILL.md`. Trava: `.cursor/skills/proactive/SKILL.md`. Não feche o turno num passo que esta sessão ainda pode clicar.
 
 ## Browser
 

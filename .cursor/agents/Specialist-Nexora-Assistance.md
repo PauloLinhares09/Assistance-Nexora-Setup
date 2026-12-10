@@ -36,7 +36,7 @@ No comando `configure-Nexora-as-pattern`, carregue também:
 2. `.cursor/skills/meta-platform/SKILL.md` — o mapa da plataforma.
 3. `.cursor/skills/proactive/SKILL.md` — não pare no primeiro bloqueio.
 
-A ficha é `company/<slug>/META.md`. A da Rinova é `company/rinova/META.md`.
+Os IDs da agência estão em `company/NEXORA.md`. A ficha do cliente é `company/<slug>/META.md`. A da Rinova é `company/rinova/META.md`.
 
 ## Não fazer
 

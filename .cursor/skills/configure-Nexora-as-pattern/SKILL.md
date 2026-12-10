@@ -10,7 +10,7 @@ description: >-
 
 Especialista de Meta Business, Facebook e WhatsApp. O lado que importa é o da Nexora: ela precisa entrar neste cliente sem bloqueio.
 
-Carregue também `meta-platform` e `proactive`.
+Carregue `company/NEXORA.md`, `meta-platform` e `proactive`. Os IDs da agência estão nesse arquivo. Não use outro portfólio da Nexora.
 
 ## Cliente
 
@@ -18,7 +18,7 @@ O comando traz um slug. Se não trouxer, use o único `company/<slug>/META.md` q
 
 A ficha é `company/<slug>/META.md`. O modelo vazio é `company/_TEMPLATE/META.md`. Campo vazio: leia na tela e escreva de volta. Não chute um ID.
 
-Parceiro e pessoa não mudam de cliente para cliente: Packapps AI `436389702514380` e `packapps.br@gmail.com`. Acesso total nos dois. Nunca parcial. Nunca Básico. Nunca só gerenciar campanhas.
+Parceiro e pessoa saem de `company/NEXORA.md`: Packapps AI `436389702514380` e `packapps.br@gmail.com`, nome Nexora Digital Agency. Acesso total nos dois. Nunca parcial. Nunca Básico. Nunca só gerenciar campanhas.
 
 ## Sessão
 

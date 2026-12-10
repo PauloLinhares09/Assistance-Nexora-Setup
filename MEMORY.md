@@ -3,7 +3,8 @@
 Updated: 2026-12-10
 
 - Este repositório é o setup que a clínica abre no Cursor dela. O agente é `Specialist-Nexora-Assistance`.
-- A sessão certa é o Facebook já logado neste computador, no portfólio Rinova Odonto. Sem senha no arquivo.
+- A sessão certa é o Facebook já logado neste computador, no portfólio da ficha. Sem senha no arquivo.
+- Os IDs da agência estão em `company/NEXORA.md`. Os da Rinova estão em `company/rinova/META.md`.
 - A Nexora entra com Acesso total. A conta de trabalho é a NEXORA - CA. A CA01 não se abre.
 - Não publicar e não gastar neste setup.
 - Só se escreve neste repositório.
