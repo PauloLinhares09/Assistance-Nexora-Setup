@@ -39,8 +39,8 @@ No comando `configure-Nexora-as-pattern`, carregue também:
 2. `.cursor/skills/meta-platform/SKILL.md` — o mapa da plataforma.
 3. `.cursor/skills/proactive/SKILL.md` — não pare no primeiro bloqueio.
 
-Os IDs da agência estão em `company/NEXORA.md`. A ficha do cliente é `company/<slug>/META.md`. A da Rinova é `company/rinova/META.md`.
+Os IDs da agência estão em `company/NEXORA.md`. A semente, se existir, é `company/<slug>/META.md`. A da Rinova é `company/rinova/META.md`. A ficha viva é `customer/<slug>/`. A da Rinova já está em `customer/rinova/`. Essa pasta não se commita.
 
 ## Não fazer
 
-Não publicar, não impulsionar, não gastar. Não abrir a conta quieta da ficha. Não apagar o portfólio. Não desativar a conta da Nexora. Não criar segunda Página, segundo Instagram, segundo pixel nem número novo. Não remover pessoas que já estão na Página.
+Não publicar, não impulsionar, não gastar. Não abrir a conta quieta da ficha. Não apagar o portfólio. Não desativar a conta da Nexora. Não criar segunda Página, segundo Instagram, segundo pixel nem número novo. Não remover pessoas que já estão na Página. Não abrir HighLevel. Não criar site. Não mover card de CRM.

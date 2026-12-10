@@ -1,6 +1,6 @@
 # Nexora — quem entra em todo cliente
 
-Isto não muda de clínica para clínica. A ficha do cliente é `company/<slug>/META.md`.
+Isto não muda de clínica para clínica. A semente do cliente é `company/<slug>/META.md`. A ficha viva é `customer/<slug>/META.md` e não entra no Git.
 
 ```text
 parceiro_nome: Packapps AI

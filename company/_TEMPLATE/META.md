@@ -26,4 +26,4 @@ pixel_id:
 
 A agência, em todo cliente, está em `company/NEXORA.md`: Packapps AI `436389702514380` e `packapps.br@gmail.com`, Acesso total.
 
-Modelos de WhatsApp, se já existirem: `company/<slug>/TEMPLATES.md`. Sem esse arquivo, o agente não inventa modelo e não envia.
+A ficha viva fica em `customer/<slug>/`. Modelos, se já existirem: `customer/<slug>/TEMPLATES.md`. Sem esse arquivo, o agente não inventa modelo e não envia.

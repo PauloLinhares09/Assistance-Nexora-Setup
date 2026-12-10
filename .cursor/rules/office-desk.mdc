@@ -11,7 +11,7 @@ No início, leia `company/memory/Specialist-Nexora-Assistance/MEMORY.md`. Não l
 
 | Precisa de | Carregar |
 |------------|----------|
-| Meta de um cliente | `company/NEXORA.md`, `configure-Nexora-as-pattern`, `meta-platform`, `proactive` e `company/<slug>/META.md` |
+| Meta de um cliente | `company/NEXORA.md`, `configure-Nexora-as-pattern`, `meta-platform`, `proactive`. Semente em `company/<slug>/META.md`. Ficha viva em `customer/<slug>/`, fora do Git |
 | Tool | `company/OFFICIAL_TOOLS_REGISTRY.md` |
 | Nota do dia | `memory/YYYY-MM-DD.md` |
 

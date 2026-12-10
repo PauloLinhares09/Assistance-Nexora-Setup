@@ -7,3 +7,7 @@
 credentials.json
 token.json
 secrets/
+
+# Ficha do cliente. Rule: .cursor/rules/project-mandatory-policy.mdc
+customer/**
+!customer/README.md

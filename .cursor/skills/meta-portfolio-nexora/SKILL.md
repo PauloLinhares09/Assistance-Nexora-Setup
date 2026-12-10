@@ -7,7 +7,7 @@ description: >-
 
 # Meta — acesso da Nexora
 
-Agência: `company/NEXORA.md`. Lei desta clínica: `company/rinova/META.md`. Mapa: `.cursor/skills/meta-platform/SKILL.md`. Trava: `.cursor/skills/proactive/SKILL.md`. Não feche o turno num passo que esta sessão ainda pode clicar.
+Agência: `company/NEXORA.md`. Ficha viva: `customer/rinova/META.md`. Semente: `company/rinova/META.md`. Mapa: `.cursor/skills/meta-platform/SKILL.md`. Trava: `.cursor/skills/proactive/SKILL.md`. Não feche o turno num passo que esta sessão ainda pode clicar.
 
 ## Browser
 
@@ -21,8 +21,8 @@ Um passo da lei por vez. Snapshot antes de clicar. Não clique em **Excluir empr
 
 O passo aberto, visto em 2026-12-10: Contas do WhatsApp estava vazio. Adicionar → Vincular uma conta do WhatsApp Business → Brasil → `61995030638`. O código fica no celular. Não invente outro número.
 
-Depois ligue esse número à Página, à NEXORA - CA e dê Acesso total ao parceiro `436389702514380` e a `packapps.br@gmail.com`.
+Depois ligue esse número à Página e à NEXORA - CA, até ele aparecer como destino. Número de teste da Meta não serve. Dê Acesso total ao parceiro `436389702514380` e a `packapps.br@gmail.com`. Não abra HighLevel. Não crie site.
 
 ## Fim
 
-Escreva em `company/rinova/META.md`, no fim, a data e o que a tela mostrou. Sem senha, sem código, sem cartão. Nenhum anúncio publicado.
+Escreva em `customer/rinova/META.md` e `customer/rinova/STATUS.md` a data e o que a tela mostrou. Sem senha, sem código, sem cartão. Nenhum anúncio publicado.

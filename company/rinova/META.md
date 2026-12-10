@@ -1,6 +1,6 @@
 # META — rinova
 
-Ficha deste cliente. A agência está em `company/NEXORA.md`. Outro cliente usa `company/<slug>/META.md`. O comando é `configure-Nexora-as-pattern`.
+Semente deste cliente. A ficha viva é `customer/rinova/META.md`. Fato novo não volta para este arquivo. A agência está em `company/NEXORA.md`. O comando é `configure-Nexora-as-pattern`.
 
 Quem clica é o Facebook já logado neste computador. Se o nome na tela não for o `facebook_de`, pare. Não publicar. Não gastar.
 
