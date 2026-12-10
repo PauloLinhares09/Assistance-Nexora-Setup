@@ -1,29 +1,51 @@
 # META — rinova
 
-Ficha deste cliente. Outro cliente usa `company/<slug>/META.md`, no formato `company/_TEMPLATE/META.md`. O comando é `configure-Nexora-as-pattern`.
+Semente deste cliente. A ficha viva é `customer/rinova/META.md`. Fato novo não volta para este arquivo. A agência está em `company/NEXORA.md`. O comando é `configure-Nexora-as-pattern`.
 
-# Rinova Odonto — o que a Nexora precisa
+Quem clica é o Facebook já logado neste computador. Se o nome na tela não for o `facebook_de`, pare. Não publicar. Não gastar.
 
-Quem clica é o Facebook já logado neste computador. Na tela de Páginas, o usuário certo aparece como Osvaldir Júnior. Se o Facebook logado for outro, pare.
+```text
+slug: rinova
+nome: RINOVA ODONTO
+razao: RINOVA SERVIÇOS DE ODONTOLOGIA LTDA
+facebook_de: Osvaldir Júnior
+portfolio_nome: Rinova Odonto
+portfolio_id: 997740017068476
+pagina_nome: Rinova Odonto
+pagina_id: 300008909867533
+instagram: @rinova.odonto
+instagram_user_id: 17841408103979901
+instagram_asset_id: 107250338685143
+whatsapp_anuncio: (61) 99503-0638
+whatsapp_digitos: 61995030638
+whatsapp_pais: Brasil
+whatsapp_nao_mexer: (61) 9580-3530
+whatsapp_nao_e_anuncio: (61) 99610-2623
+conta_nexora_nome: NEXORA - CA
+conta_nexora_id: act_2852176148513372
+conta_nexora_numero: 2852176148513372
+conta_quieta_nome: CA01 - RINOVA
+conta_quieta_id: act_2003171060142246
+pixel_id: 2030322704239357
+pagina_que_fica: Recanto do Cajueiro
+pessoas_que_ficam: CAPTAÇÃO 360, Osvaldir Júnior, Recanto do Cajueiro, Vitor Messias
+```
 
-Não publicar. Não gastar. Não digitar senha, código, cartão nem token neste repositório.
+O pixel fica ligado à NEXORA - CA. Não criar outro. Não está instalado em site. Não gerar token.
 
-| Peça | Valor |
-|------|--------|
-| Portfólio | Rinova Odonto `997740017068476` |
-| Página | Rinova Odonto `300008909867533` |
-| Instagram | `@rinova.odonto`, ligado a essa Página |
-| WhatsApp do anúncio | `(61) 99503-0638`, só vincular |
-| Fora | `(61) 9580-3530` |
-| Conta da Nexora | NEXORA - CA `act_2852176148513372` |
-| Conta que fica quieta | CA01 - RINOVA `act_2003171060142246` |
-| Pixel | `2030322704239357`, ligado à NEXORA - CA |
-| Parceiro | Packapps AI `436389702514380` |
-| Pessoa | `packapps.br@gmail.com` |
+A CA01 fica. O Osvaldir administra. Não abrir, não desativar, não encerrar campanha nela.
 
-Acesso dos dois, em Página, Instagram, WhatsApp, NEXORA - CA e pixel: **Acesso total**. Nunca parcial. Nunca Básico.
+Recanto do Cajueiro fica na lista. Não remover as pessoas que já estão na Página Rinova Odonto. Não desligar o Instagram por causa do aviso de ativo conectado.
 
-Recanto do Cajueiro aparece na lista de Páginas e fica. Não remova pessoas que já estão na Página Rinova Odonto.
+O que já atende no WhatsApp continua, salvo se a própria tela mostrar que é o bloqueio. Não cadastrar o `99503-0638` de novo. Não desconectar.
+
+## Visto em 2026-12-10
+
+Portfólio, Página e NEXORA - CA abertos na sessão dele. Lista de WhatsApp do portfólio vazia. O próximo clique é Contas do WhatsApp → Adicionar → Vincular → Brasil → `61995030638`. O código fica no celular.
+
+Parceiro e pessoa ainda precisam de Acesso total em cada ativo, inclusive nesse WhatsApp. Página, Recanto, NEXORA - CA e `@rinova.odonto` já terem aparecido para a Packapps não fecha o acesso.
+
+Pagamento da NEXORA - CA: se não houver cartão da clínica, a pessoa na tela cadastra. Sem dígito aqui.
 
 ## Links
 
@@ -46,7 +68,7 @@ https://business.facebook.com/latest/settings/whatsapp_business_presence?busines
 NEXORA - CA
 https://business.facebook.com/latest/settings/ad_accounts?business_id=997740017068476&selected_asset_id=2852176148513372
 
-Pagamento, se faltar cartão da clínica
+Pagamento
 https://business.facebook.com/billing_hub/payment_settings?asset_id=2852176148513372&business_id=997740017068476
 
 Pixel
@@ -61,12 +83,12 @@ https://business.facebook.com/latest/settings/people?business_id=997740017068476
 
 ## Ordem
 
-1. A Central de Contas deste Facebook tem a conta que administra o Rinova Odonto. Sem isso o portfólio não abre.
-2. O portfólio aberto é o Rinova Odonto `997740017068476`.
-3. A Página é a Rinova Odonto. O `@rinova.odonto` está ligado a ela.
-4. O `(61) 99503-0638` entra em Contas do WhatsApp por **Vincular**. Não cadastrar de novo.
-5. A NEXORA - CA recebe Página, Instagram, esse WhatsApp e o pixel. A CA01 não se abre e não se desativa.
-6. Se faltar pagamento, a pessoa na frente da tela cadastra o cartão da clínica. O número não entra no chat.
-7. Parceiro e `packapps.br@gmail.com` ficam com Acesso total em cada ativo. Onde a tela oferecer vínculo, vínculo adicional ou recurso, a Nexora entra com Acesso total.
+1. Central de Contas com o Facebook que administra o Rinova Odonto. Sem isso o portfólio não abre.
+2. Portfólio `997740017068476`. Não criar um segundo. Não clicar em Excluir empresa.
+3. Página `300008909867533`. `@rinova.odonto` ligado a ela. Não criar outra.
+4. Vincular `(61) 99503-0638`. Não usar o `9580-3530` nem o `99610-2623`.
+5. NEXORA - CA recebe Página, Instagram, esse WhatsApp e o pixel. CA01 não se abre.
+6. Cartão da clínica, se faltar. Só "pagamento ok".
+7. Packapps AI `436389702514380` e `packapps.br@gmail.com` (Nexora Digital Agency) com Acesso total em cada ativo.
 
 Pronto quando os dois estão em Acesso total e nenhum anúncio foi publicado.

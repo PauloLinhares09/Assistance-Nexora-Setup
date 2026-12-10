@@ -8,7 +8,7 @@ description: >-
 
 # Plataforma Meta
 
-Isto é o mapa. Os IDs desta clínica estão em `company/rinova/META.md`.
+Isto é o mapa. Os IDs da agência estão em `company/NEXORA.md`. Os IDs do cliente estão em `company/<slug>/META.md`.
 
 ## Peças
 

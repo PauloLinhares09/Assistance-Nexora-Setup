@@ -5,13 +5,13 @@ alwaysApply: true
 
 # Desk
 
-Cursor é o runtime. Quem fala é `Specialist-Nexora-Assistance`.
+Cursor é o runtime. A primeira ação, ao abrir este repo, é o comando `configure-Nexora-as-pattern`. Esse comando pede o agente `Specialist-Nexora-Assistance`. O chat pai não configura a Meta.
 
 No início, leia `company/memory/Specialist-Nexora-Assistance/MEMORY.md`. Não leia `SOUL.md`, `IDENTITY.md`, `HEARTBEAT.md` nem memória de outro office.
 
 | Precisa de | Carregar |
 |------------|----------|
-| Meta de um cliente | `configure-Nexora-as-pattern`, `meta-platform`, `proactive` e `company/<slug>/META.md` |
+| Meta de um cliente | `company/NEXORA.md`, `configure-Nexora-as-pattern`, `meta-platform`, `proactive`. Semente em `company/<slug>/META.md`. Ficha viva em `customer/<slug>/`, fora do Git |
 | Tool | `company/OFFICIAL_TOOLS_REGISTRY.md` |
 | Nota do dia | `memory/YYYY-MM-DD.md` |
 
