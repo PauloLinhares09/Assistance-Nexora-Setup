@@ -8,6 +8,7 @@ parceiro_id: 436389702514380
 pessoa_email: packapps.br@gmail.com
 pessoa_nome: Nexora Digital Agency
 acesso: Acesso total
+aviso_para: contato@nexoradigitalagency.com.br
 ```
 
 Acesso total vale em Página, Instagram, WhatsApp, conta de anúncios da Nexora e pixel. Inclui vínculo, vínculo adicional, nova Página e recurso adicional.
