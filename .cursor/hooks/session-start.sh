@@ -7,9 +7,12 @@ python3 - <<'PY'
 import json
 print(json.dumps({
     "additional_context": (
-        "Specialist-Nexora-Assistance. Read company/memory/Specialist-Nexora-Assistance/MEMORY.md. "
-        "Agency IDs: company/NEXORA.md. Client sheet: company/<slug>/META.md. Rinova: company/rinova/META.md. "
-        "Command: configure-Nexora-as-pattern. Do not load another office. "
+        "First action: run the command configure-Nexora-as-pattern. "
+        "That command must request the subagent Specialist-Nexora-Assistance. "
+        "The parent chat does not configure Meta. "
+        "The specialist reads company/memory/Specialist-Nexora-Assistance/MEMORY.md, "
+        "company/NEXORA.md, and company/<slug>/META.md. Rinova: company/rinova/META.md. "
+        "Do not load another office. "
         "Browser: the Chrome on this computer that is already on the clinic Facebook. "
         "Cursor tab only if it already shows that portfolio. Never open a login. "
         "Never use chrome-devtools-ghl, port 9222, or port 9333. "
