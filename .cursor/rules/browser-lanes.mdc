@@ -1,0 +1,18 @@
+---
+description: >-
+  Lanes de browser do setup. Use o Chrome que já está no Facebook da clínica,
+  ou a aba do Cursor se ela já mostrar o mesmo portfólio.
+alwaysApply: false
+---
+
+# Lanes de browser
+
+SSOT: `company/OFFICIAL_TOOLS_REGISTRY.md`.
+
+| Situação | Lane |
+|----------|------|
+| Facebook da clínica já aberto no Chrome | Chrome externo, skill `browser-chrome-devtools` |
+| A mesma sessão só na aba do Cursor | `cursor-ide-browser` |
+| Nenhuma aba no portfólio | Parar. Não abrir login. Não usar o Chrome da agência. |
+
+Não copiar cookie, JWT nem `localStorage` entre as lanes. Detalhe: `tools/chrome-devtools-dom/README.md` e `browser-access/README.md`.

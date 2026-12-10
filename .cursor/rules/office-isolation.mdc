@@ -1,0 +1,18 @@
+---
+description: Assistente pessoal é um pacote fechado — não escrever fora deste repositório sem pedido explícito
+alwaysApply: true
+---
+
+# Pacote fechado
+
+Quando o trabalho está neste office, a raiz abaixo é a única superfície de escrita.
+
+```text
+Assistance-Nexora-Setup/
+```
+
+Não editar outro repo (`Nexora-Digital-Agency`, `apresentacao-boarding`, `Personal-Assistance-Office`, `OpenClaw-MrCoder/office/*`) nem `~/.cursor/mcp.json`.
+
+Ler um caminho externo só se o dono apontar esse caminho nesta conversa. Escrever fora só depois de um pedido em `company/order-requests/` com confirmação dele.
+
+Fronteira: `company/REPO_BOUNDARY.md`.

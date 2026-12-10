@@ -1,0 +1,20 @@
+---
+description: Desk do assistente pessoal — quem fala, o que carregar, qual browser usar
+alwaysApply: true
+---
+
+# Desk
+
+Cursor é o runtime. Quem fala é `Specialist-Nexora-Assistance`.
+
+No início, leia `company/memory/Specialist-Nexora-Assistance/MEMORY.md`. Não leia `SOUL.md`, `IDENTITY.md`, `HEARTBEAT.md` nem memória de outro office.
+
+| Precisa de | Carregar |
+|------------|----------|
+| Meta de um cliente | `configure-Nexora-as-pattern`, `meta-platform`, `proactive` e `company/<slug>/META.md` |
+| Tool | `company/OFFICIAL_TOOLS_REGISTRY.md` |
+| Nota do dia | `memory/YYYY-MM-DD.md` |
+
+Browser: o Chrome deste computador que já está no Facebook da clínica. Segunda via: a aba do Cursor, só se ela já mostrar o mesmo portfólio. Nunca o Chrome da agência.
+
+Escreva só neste repositório. Sem segredos em Markdown. Não publique e não gaste.
