@@ -7,13 +7,13 @@ alwaysApply: true
 
 # Política obrigatória do projeto
 
-Quando `configure-Nexora-as-pattern` rodar, a primeira escrita é a pasta do cliente.
+Quando `configure-Nexora-as-pattern` rodar, a primeira fala são três perguntas: nome da pessoa, nome do negócio e e-mail. Sem resposta, não há pasta.
+
+O slug sai do nome do negócio: minúsculo, sem acento, espaço vira hífen. Rinova Odonto é `rinova`. Não invente outro slug.
 
 ```text
 customer/<slug>/
 ```
-
-O slug vem do comando. Se não vier, use a única ficha em `company/<slug>/META.md`. Se houver mais de uma, pare e pergunte. Não invente o slug.
 
 Grave nessa pasta tudo o que este cliente precisa: a ficha, os IDs confirmados na tela e a data. Sem senha, código, cartão ou token. Se existir `company/<slug>/META.md`, copie para `customer/<slug>/META.md` e passe a escrever só na cópia.
 

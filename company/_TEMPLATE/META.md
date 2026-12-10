@@ -4,6 +4,8 @@ Preencha só o que já está na tela ou no contrato. O que não souber fica vazi
 
 ```text
 slug:
+nome_cliente:
+email_cliente:
 nome:
 facebook_de:          # o nome que aparece como Você na tela de Páginas
 portfolio_nome:
