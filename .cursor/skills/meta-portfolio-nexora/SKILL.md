@@ -17,6 +17,8 @@ Agência: `company/NEXORA.md`. Ficha viva: `customer/rinova/META.md`. Semente: `
 
 ## Clique
 
+O portfólio da Rinova já existe: `997740017068476`. Se a aba ainda não estiver nele, abra `https://business.facebook.com/latest/settings/business_info?business_id=997740017068476`. Não clique em Criar empresa. Se a Meta falar em limite de portfólios, pare. Não exclua outro.
+
 Um passo da lei por vez. Snapshot antes de clicar. Não clique em **Excluir empresa permanentemente** nem em **Desativar** na NEXORA - CA.
 
 O passo aberto, visto em 2026-12-10: Contas do WhatsApp estava vazio. Adicionar → Vincular uma conta do WhatsApp Business → Brasil → `61995030638`. O código fica no celular. Não invente outro número.

@@ -7,9 +7,9 @@ alwaysApply: true
 
 # Política obrigatória do projeto
 
-Quando `configure-Nexora-as-pattern` rodar, a primeira fala são três perguntas: nome da pessoa, nome do negócio e e-mail. Sem resposta, não há pasta.
+Quando `configure-Nexora-as-pattern` rodar pela primeira vez neste cliente, a primeira fala pede o briefing da Nexora. Sem essa mensagem, não há pasta. Não pergunte nome, negócio nem e-mail para o cliente.
 
-O slug sai do nome do negócio: minúsculo, sem acento, espaço vira hífen. Rinova Odonto é `rinova`. Não invente outro slug.
+O slug é a linha `slug` do briefing. Rinova é `rinova`. Não invente outro slug. A mensagem inteira fica em `customer/<slug>/BRIEFING.md`. Se esse arquivo já existir, não peça de novo.
 
 ```text
 customer/<slug>/

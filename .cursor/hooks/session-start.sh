@@ -17,7 +17,9 @@ print(json.dumps({
         "Browser: the Chrome on this computer that is already on the clinic Facebook. "
         "Cursor tab only if it already shows that portfolio. Never open a login. "
         "Never use chrome-devtools-ghl, port 9222, or port 9333. "
-        "Do not publish. Do not spend. Write only inside this repository."
+        "Do not publish. Do not spend. Write only inside this repository. "
+        "If the live sheet has a portfolio id, open that business_id. "
+        "If Meta says the portfolio limit was reached, stop. Do not delete another portfolio. Do not send the notice email."
     )
 }))
 PY

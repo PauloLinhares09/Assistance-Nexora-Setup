@@ -28,6 +28,9 @@ Acesso parcial, Básico ou só gerenciar campanhas deixa a Nexora travada. Onde 
 
 ## Como ler um travamento
 
+- Ficha com `portfolio_id`: abra `https://business.facebook.com/latest/settings/business_info?business_id=` seguido desse ID. Não crie outro.
+- Filtro do seletor vazio: limpe a busca e leia a lista inteira. Isso não é "não existe portfólio".
+- "Atingiu o limite de portfólios" em Criar empresa: pare. Não exclua um existente. Não use o portfólio de outro negócio. Sem o deste negócio, Página, WhatsApp, conta e pixel não abrem, e o e-mail para a Nexora não sai.
 - "Precisa de uma conta do Facebook na Central de Contas": abra `https://accountscenter.facebook.com/accounts/` e adicione o Facebook que já administra o portfólio.
 - "Conteúdo não disponível" numa conta de WhatsApp: falta controle do portfólio. Volte em Parceiros e Pessoas e complete o Acesso total. Não crie outro portfólio.
 - Lista de WhatsApp vazia: Adicionar → Vincular. O número já está no aplicativo.
@@ -37,4 +40,4 @@ Acesso parcial, Básico ou só gerenciar campanhas deixa a Nexora travada. Onde 
 
 ## Fora do trabalho
 
-Perfil pessoal no lugar da Página. Segundo portfólio. Segunda Página. Segundo Instagram. Segundo pixel. Número novo. Conta de anúncios de outro operador. Token, senha, código e cartão no arquivo.
+Perfil pessoal no lugar da Página. Segundo portfólio. Excluir um portfólio para caber outro. Segunda Página. Segundo Instagram. Segundo pixel. Número novo. Conta de anúncios de outro operador. Token, senha, código e cartão no arquivo.
