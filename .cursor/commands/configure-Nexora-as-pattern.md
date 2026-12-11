@@ -2,19 +2,13 @@ A primeira ação deste repositório é esta. Peça o agente `Specialist-Nexora-
 
 Ele é o especialista máximo de Meta Ads e carrega todas as skills, inclusive `proactive`. Bloqueio de tela ele destrava sozinho. Só pergunta ao Paulo, que acompanha esta execução, quando a ação for extremamente sensível: senha, código, cartão, apagar, desativar, publicar ou gastar.
 
-A primeira mensagem dele são três perguntas, juntas, e ele espera a resposta:
+Na primeira execução deste cliente, a primeira mensagem é uma só: cole o briefing da Nexora. Quem escreve esse texto é a Nexora. A pessoa na tela cola. Sem esse briefing ele não clica na Meta e não cria pasta. Não pergunte nome, negócio nem e-mail para o cliente.
 
-1. Qual é o seu nome?
-2. Qual é o nome do negócio? Neste caso, a clínica.
-3. Qual é o seu e-mail?
-
-Sem essas três respostas ele não clica na Meta e não cria pasta. O e-mail é o que ele usa no fim: abre essa caixa e escreve para a Nexora.
-
-Com o nome do negócio, ele cria o slug: minúsculo, sem acento, espaço vira hífen. Rinova Odonto continua `rinova`, porque a semente já é `company/rinova/META.md`. Esse slug é quem está sendo atendido nesta sessão.
+O briefing traz o slug, o nome, o e-mail, o contato, o negócio, a necessidade e o que a Nexora precisa nesta configuração. O slug é o do briefing. Rinova continua `rinova`. O e-mail do briefing é o que ele usa no fim: abre essa caixa e escreve para a Nexora.
 
 Ele lê `company/NEXORA.md` e roda a skill `configure-Nexora-as-pattern`. Na Rinova, roda também `meta-portfolio-nexora`. A ficha viva é `customer/<slug>/`. Configure o que a Nexora precisa para anunciar sem bloqueio: Página, Instagram, WhatsApp do anúncio e pixel ligados à conta da Nexora, parceiro e pessoa com acesso total. Número de teste da Meta não serve. HighLevel, site e campanha não são desta sessão.
 
-Grave nome, negócio, e-mail e o que a tela confirmar em `customer/<slug>/`. Essa pasta não entra no Git. A rule é `project-mandatory-policy`.
+Grave o briefing inteiro em `customer/<slug>/BRIEFING.md`, e nome, e-mail, contato e o que a tela confirmar na ficha. Essa pasta não entra no Git. A rule é `project-mandatory-policy`. Se `BRIEFING.md` desse slug já existir, não peça de novo.
 
 O Facebook desse cliente já está logado. Deixe a Nexora com acesso total, como agência, sem bloqueio. Termine o acesso. Não publique e não gaste.
 
